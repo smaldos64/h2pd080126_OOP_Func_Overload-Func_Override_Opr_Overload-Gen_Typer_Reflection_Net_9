@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using PrintStuffNuGet;
 
 namespace OperatorOverload
 {
@@ -148,6 +149,15 @@ namespace OperatorOverload
             TestGenericClass<Point> TestGenericClass_Point_Object = new TestGenericClass<Point>(Point_Object_1);
             TestGenericClass_Point_Object.PrintValue();
             Console.WriteLine(TestGenericClass_Point_Object);
+
+            Console.WriteLine();
+            TestGenericClass_Point_Object.PrintStuff();
+
+            Console.WriteLine();
+            Point_Object_5.PrintStuff();
+
+            Console.WriteLine();
+            TestGenericClass_Int_Object.PrintStuff();
 
             Console.ReadLine();
         }
