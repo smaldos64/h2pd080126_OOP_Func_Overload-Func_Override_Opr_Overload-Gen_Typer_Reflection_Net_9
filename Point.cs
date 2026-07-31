@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace OperatorOverload
 {
-    public class Point
+    public class Point : IExtendedPrintable
     {
         private double _xCoordinate;
         private double _yCoordinate;
@@ -41,6 +41,8 @@ namespace OperatorOverload
             this.YCoordinate = YCoordinateParameter;
         }
 
+        // Constructor Overload, som gør det muligt, at lave et Point objekt
+        // uden at skulle angive X og Y koordinaterne.
         public Point() : this(0, 0)
         {
         }
@@ -77,7 +79,7 @@ namespace OperatorOverload
         }
 
         public static bool operator ==(Point Point1,
-                                        Point Point2)
+                                       Point Point2)
         {
             return (Point1.Equals(Point2));
         }
@@ -94,6 +96,11 @@ namespace OperatorOverload
         public override string ToString()
         {
             return ("(" + this.XCoordinate.ToString() + "; " + this.YCoordinate.ToString() + ")");
+        }
+
+        public string ToExtendedString()
+        {
+            return ("(x; y) er : " + this);
         }
     }
 }

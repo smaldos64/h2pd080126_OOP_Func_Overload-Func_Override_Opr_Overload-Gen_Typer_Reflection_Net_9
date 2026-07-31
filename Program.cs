@@ -108,7 +108,7 @@ namespace OperatorOverload
             
             for (int PointCounter = 0; PointCounter < PointList.Count; PointCounter++)
             {
-                Console.WriteLine($"Punkt {PointCounter + 1} har koordinaterne {PointList[PointCounter]}");
+                Console.WriteLine($"Punkt {PointCounter + 1} har koordinaterne {PointList[PointCounter].ToExtendedString()}");
             }
 
             PointList = PointList.Distinct().ToList();
@@ -118,7 +118,7 @@ namespace OperatorOverload
             
             for (int PointCounter = 0; PointCounter < PointList.Count; PointCounter++)
             {
-                Console.WriteLine($"Punkt {PointCounter + 1} har koordinaterne {PointList[PointCounter]}");
+                Console.WriteLine($"Punkt {PointCounter + 1} har koordinaterne {PointList[PointCounter].ToExtendedString()}");
             }
             Console.WriteLine();
 

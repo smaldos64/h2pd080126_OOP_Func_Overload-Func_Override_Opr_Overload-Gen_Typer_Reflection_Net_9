@@ -19,5 +19,17 @@ namespace OperatorOverload
         {
             Console.WriteLine(this.ClassValue);
         }
+
+        public override string ToString()
+        {
+            if (this.ClassValue is IExtendedPrintable extendedPrint)
+            {
+                return ($"TestGenericClass<{typeof(T).Name}>: {extendedPrint.ToExtendedString()}");
+            }
+            else
+            {
+                return ($"TestGenericClass<{typeof(T).Name}>: {this.ClassValue}");
+            }
+        }
     }
 }
